@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, 'Times New Roman', serif; background: #101418; color: #e8e4da; line-height: 1.6; }
+.wrap { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+a { color: #d9a441; }
+.site-header { background: #0a0d10; border-bottom: 2px solid #d9a441; padding: 14px 0; }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.brand { font-size: 1.5rem; font-weight: bold; color: #e8e4da; text-decoration: none; letter-spacing: .5px; }
+.brand span { color: #d9a441; font-size: 1.1rem; }
+nav a { margin-left: 16px; text-decoration: none; font-size: .98rem; }
+nav a:hover { text-decoration: underline; }
+main { padding: 28px 0 10px; }
+h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 12px; }
+h2 { font-size: 1.4rem; margin: 28px 0 10px; color: #f0ead8; }
+.lede { font-size: 1.12rem; color: #cfc9ba; }
+.disclosure-note { background: #1b2129; border-left: 4px solid #d9a441; padding: 10px 14px; font-size: .95rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; margin: 20px 0; }
+.card { background: #171d24; border: 1px solid #2a323d; border-radius: 8px; padding: 16px; }
+.card h3 { margin: 0 0 8px; font-size: 1.05rem; line-height: 1.35; }
+.card p { margin: 0 0 10px; font-size: .95rem; color: #cfc9ba; }
+.btn { display: inline-block; background: #d9a441; color: #101418 !important; padding: 8px 14px; border-radius: 5px; text-decoration: none; font-weight: bold; font-size: .92rem; }
+.btn:hover { background: #eabb5e; }
+.lane-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 20px 0; }
+.lane { background: #171d24; border: 1px solid #2a323d; border-top: 4px solid #d9a441; border-radius: 8px; padding: 18px; }
+.lane h2 { margin-top: 0; }
+.list-links li { margin-bottom: 8px; }
+.site-footer { border-top: 1px solid #2a323d; margin-top: 34px; padding: 18px 0 30px; font-size: .9rem; color: #a49d8c; }
+.site-footer a { color: #d9a441; }
